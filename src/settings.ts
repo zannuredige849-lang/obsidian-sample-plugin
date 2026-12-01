@@ -1,18 +1,18 @@
 import { App, PluginSettingTab, Setting } from 'obsidian';
-import MyPlugin from './main';
+import ExamplePlugin from './main';
 
-export interface MyPluginSettings {
+export interface ExamplePluginSettings {
 	mySetting: string;
 }
 
-export const DEFAULT_SETTINGS: MyPluginSettings = {
+export const DEFAULT_SETTINGS: ExamplePluginSettings = {
 	mySetting: 'default',
 };
 
-export class SampleSettingTab extends PluginSettingTab {
-	plugin: MyPlugin;
+export class ExampleSettingTab extends PluginSettingTab {
+	plugin: ExamplePlugin;
 
-	constructor(app: App, plugin: MyPlugin) {
+	constructor(app: App, plugin: ExamplePlugin) {
 		super(app, plugin);
 		this.plugin = plugin;
 	}
